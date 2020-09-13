@@ -12,7 +12,7 @@ for namefile in namefiles:
         header = file.readline()
         header = re.sub(r'(#\s|\n)', '', header)
         url = re.sub(r'.\w*$', '', namefile)
-        _sidebar += f"    1. [{header}]({url})\n"
+        _sidebar += f"1. [{header}]({url})\n"
 
 with open("_Sidebar.md", "wt", encoding="utf-8") as file:
     file.write(_sidebar)
